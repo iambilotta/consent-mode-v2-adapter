@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>consent-mode-v2-adapter | vanilla-cookieconsent example</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css">
+
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #222; }
+  pre { background: #f4f4f4; padding: 1rem; overflow-x: auto; border-radius: 4px; font-size: 0.85rem; }
+  footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid #ddd; color: #555; font-size: .9rem; }
+  a { color: #0066cc; }
+</style>
+</head>
+<body>
+
+<h1>consent-mode-v2-adapter | with vanilla-cookieconsent</h1>
+<p>Open the console: you should see <code>gtag('consent','default', ...)</code> push synchronously, then <code>'update'</code> after you click a banner button.</p>
+
+<p>This page wires the adapter to vanilla-cookieconsent via ESM CDN. In a real project, install both from npm.</p>
+
+<pre><code>npm install consent-mode-v2-adapter vanilla-cookieconsent</code></pre>
+
+<footer>
+  <a href="#" data-cc="show-preferencesModal">Gestione cookie</a>
+  &nbsp;|&nbsp;
+  <a href="/cookie-policy">Cookie Policy</a>
+  &nbsp;|&nbsp;
+  <a href="/privacy-policy">Privacy Policy</a>
+</footer>
+
+<script type="module">
+  import * as CookieConsent from 'https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.esm.js';
+  import {
+    setDefaultConsent,
+    defaultCategories,
+    translations,
+  } from 'https://cdn.jsdelivr.net/npm/consent-mode-v2-adapter@0.1.0/dist/consent-mode-v2-adapter.esm.js';
+  import { wireVanillaCookieConsent } from 'https://cdn.jsdelivr.net/npm/consent-mode-v2-adapter@0.1.0/dist/adapters/vanilla-cookieconsent.esm.js';
+
+  // Step 1: default-denied state pushed BEFORE GTM/GA4 fires any tag.
+  setDefaultConsent();
+
+  // Step 2: configure banner; on user choice, the adapter emits the
+  // granular gtag('consent','update', ...).
+  const update = () => wireVanillaCookieConsent(CookieConsent);
+
+  CookieConsent.run({
+    guiOptions: {
+      consentModal: { layout: 'box', position: 'middle center', equalWeightButtons: true },
+      preferencesModal: { layout: 'box', equalWeightButtons: true },
+    },
+    disablePageInteraction: true,
+    categories: defaultCategories,
+    language: { default: 'it', translations },
+    onConsent: update,
+    onChange: update,
+  });
+
+  // Diagnostic logging for the demo.
+  window.dataLayer = window.dataLayer || [];
+  console.log('[example] dataLayer reference', window.dataLayer);
+</script>
+
+</body>
+</html>

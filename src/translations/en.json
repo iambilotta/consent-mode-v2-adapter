@@ -1,0 +1,42 @@
+{
+  "consentModal": {
+    "title": "We use cookies",
+    "description": "This site uses technical, analytics and marketing cookies to improve your experience. <a href=\"/cookie-policy\">Cookie Policy</a> | <a href=\"/privacy-policy\">Privacy Policy</a>",
+    "acceptAllBtn": "Accept all",
+    "acceptNecessaryBtn": "Necessary only",
+    "showPreferencesBtn": "Customize"
+  },
+  "preferencesModal": {
+    "title": "Cookie preferences",
+    "acceptAllBtn": "Accept all",
+    "acceptNecessaryBtn": "Necessary only",
+    "savePreferencesBtn": "Save preferences",
+    "closeIconLabel": "Close",
+    "sections": [
+      {
+        "title": "Strictly necessary cookies",
+        "description": "Required for the site to function. They cannot be disabled.",
+        "linkedCategory": "necessary"
+      },
+      {
+        "title": "Analytics cookies",
+        "description": "Help us understand how the site is used so we can improve the experience.",
+        "linkedCategory": "analytics"
+      },
+      {
+        "title": "Marketing cookies",
+        "description": "Used to show relevant ads and measure advertising campaign performance.",
+        "linkedCategory": "marketing"
+      },
+      {
+        "title": "Preferences cookies",
+        "description": "Remember non-essential UI choices like language or theme preferences.",
+        "linkedCategory": "preferences"
+      },
+      {
+        "title": "More information",
+        "description": "For questions about how we handle cookies, see the <a href=\"/privacy-policy\">privacy policy</a>."
+      }
+    ]
+  }
+}

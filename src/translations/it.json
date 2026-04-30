@@ -1,0 +1,42 @@
+{
+  "consentModal": {
+    "title": "Utilizziamo i cookie",
+    "description": "Questo sito utilizza cookie tecnici, analitici e di marketing per migliorare la tua esperienza. <a href=\"/cookie-policy\">Cookie Policy</a> | <a href=\"/privacy-policy\">Privacy Policy</a>",
+    "acceptAllBtn": "Accetta tutti",
+    "acceptNecessaryBtn": "Solo necessari",
+    "showPreferencesBtn": "Personalizza"
+  },
+  "preferencesModal": {
+    "title": "Preferenze cookie",
+    "acceptAllBtn": "Accetta tutti",
+    "acceptNecessaryBtn": "Solo necessari",
+    "savePreferencesBtn": "Salva preferenze",
+    "closeIconLabel": "Chiudi",
+    "sections": [
+      {
+        "title": "Cookie tecnici",
+        "description": "Necessari al funzionamento del sito. Non possono essere disattivati.",
+        "linkedCategory": "necessary"
+      },
+      {
+        "title": "Cookie analitici",
+        "description": "Ci aiutano a capire come utilizzi il sito per migliorarne l'esperienza.",
+        "linkedCategory": "analytics"
+      },
+      {
+        "title": "Cookie di marketing",
+        "description": "Utilizzati per mostrarti annunci pertinenti e misurare le campagne pubblicitarie.",
+        "linkedCategory": "marketing"
+      },
+      {
+        "title": "Cookie di preferenza",
+        "description": "Memorizzano scelte non essenziali come lingua o tema dell'interfaccia.",
+        "linkedCategory": "preferences"
+      },
+      {
+        "title": "Maggiori informazioni",
+        "description": "Per domande sulla nostra gestione dei cookie, <a href=\"/privacy-policy\">consulta la privacy policy</a>."
+      }
+    ]
+  }
+}

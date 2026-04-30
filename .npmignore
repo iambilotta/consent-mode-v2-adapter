@@ -1,0 +1,10 @@
+examples/
+test/
+scripts/
+.github/
+.gitignore
+.npmignore
+.editorconfig
+eslint.config.js
+CLAUDE.md
+*.test.js

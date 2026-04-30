@@ -1,0 +1,18 @@
+consent-mode-v2-adapter
+Copyright 2026 Francesco Bilotta
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This product is a banner-agnostic Consent Mode v2 wiring helper. It does not
+bundle any third-party UI library at runtime. The optional adapter under
+`/adapters/vanilla-cookieconsent` interoperates with:
+
+  vanilla-cookieconsent
+  Copyright Orest Bida (https://github.com/orestbida/vanilla-cookieconsent)
+  Licensed under the MIT License.
+  https://github.com/orestbida/vanilla-cookieconsent
+
+The peer dependency `vanilla-cookieconsent` is declared optional in
+package.json: install it only if you want to use the bundled adapter.
+The MIT license applies to vanilla-cookieconsent itself, not to this
+adapter package.
